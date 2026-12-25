@@ -17,12 +17,12 @@ Each problem is summarized with:
 
 - Array / String: [LC 228. Summary Ranges](array-string/0228-summary-ranges.md)
 - Hash Map: [LC 383. Ransom Note](hash-map/0383-ransom-note.md)
+- Stack: [LC 20. Valid Parentheses](stack/0020-valid-parentheses.md)
 
 ## Patterns will be covered
 
 - Two pointers ⭐️
 - Sliding window ⭐️
-- Stack ⭐️
 - Binary Search ⭐️
 - Heap / Priority Queue ⭐️
 - Tree - DFS ⭐️
