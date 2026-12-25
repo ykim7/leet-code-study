@@ -15,10 +15,11 @@ Each problem is summarized with:
 
 ## Patterns covered
 
+- Hash Map: [LC 383. Ransom Note](hash-map/0383-ransom-note.md)
+
 ## Patterns will be covered
 
 - Array / String ⭐️
-- Hash map ⭐️
 - Two pointers ⭐️
 - Sliding window ⭐️
 - Stack ⭐️
