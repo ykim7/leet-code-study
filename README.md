@@ -18,6 +18,7 @@ Each problem is summarized with:
 - Array / String: [LC 228. Summary Ranges](array-string/0228-summary-ranges.md)
 - Hash Map: [LC 383. Ransom Note](hash-map/0383-ransom-note.md)
 - Stack: [LC 20. Valid Parentheses](stack/0020-valid-parentheses.md)
+- Linked List: [LC 141. Linked List Cycle](linked-list/0141-linked-list-cycle.md)
 
 ## Patterns will be covered
 
@@ -28,7 +29,6 @@ Each problem is summarized with:
 - Tree - DFS ⭐️
 - Tree - BFS ⭐️
 - Queue / Deque
-- Linked List
 - Graph - BFS / DFS
 - Graph - Union Find(DSU)
 - Greedy
