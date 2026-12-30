@@ -19,6 +19,7 @@ Each problem is summarized with:
 - Hash Map: [LC 383. Ransom Note](hash-map/0383-ransom-note.md)
 - Stack: [LC 20. Valid Parentheses](stack/0020-valid-parentheses.md)
 - Linked List: [LC 141. Linked List Cycle](linked-list/0141-linked-list-cycle.md)
+- Tree - DFS: [LC 104. Maximum Depth of Binary Tree](tree-dfs/0104-maximum-depth-of-binary-tree.md) — 🔁 **Must review: recursion**
 
 ## Patterns will be covered
 
@@ -26,7 +27,6 @@ Each problem is summarized with:
 - Sliding window ⭐️
 - Binary Search ⭐️
 - Heap / Priority Queue ⭐️
-- Tree - DFS ⭐️
 - Tree - BFS ⭐️
 - Queue / Deque
 - Graph - BFS / DFS
