@@ -15,8 +15,9 @@ Each problem is summarized with:
 
 ## Patterns covered
 
-- Array / String: [LC 228. Summary Ranges](array-string/0228-summary-ranges.md)
+- Array / String: [LC 88. Merge Sorted Array](array-string/0088-merge-sorted-array.md), [LC 228. Summary Ranges](array-string/0228-summary-ranges.md)
 - Hash Map: [LC 383. Ransom Note](hash-map/0383-ransom-note.md)
+- Two Pointers: [LC 125. Valid Palindrome](two-pointers/0125-valid-palindrome.md)
 - Stack: [LC 20. Valid Parentheses](stack/0020-valid-parentheses.md)
 - Linked List: [LC 141. Linked List Cycle](linked-list/0141-linked-list-cycle.md)
 - Tree - DFS: [LC 104. Maximum Depth of Binary Tree](tree-dfs/0104-maximum-depth-of-binary-tree.md) — 🔁 **Must review: recursion**
@@ -24,7 +25,6 @@ Each problem is summarized with:
 
 ## Patterns will be covered
 
-- Two pointers ⭐️
 - Sliding window ⭐️
 - Binary Search ⭐️
 - Heap / Priority Queue ⭐️
