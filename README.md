@@ -20,7 +20,9 @@ Each problem is summarized with:
 - Two Pointers: [LC 125. Valid Palindrome](two-pointers/0125-valid-palindrome.md)
 - Stack: [LC 20. Valid Parentheses](stack/0020-valid-parentheses.md)
 - Linked List: [LC 141. Linked List Cycle](linked-list/0141-linked-list-cycle.md)
-- Tree - DFS: [LC 104. Maximum Depth of Binary Tree](tree-dfs/0104-maximum-depth-of-binary-tree.md) — 🔁 **Must review: recursion**
+- Tree - DFS:
+  - [LC 104. Maximum Depth of Binary Tree](tree-dfs/0104-maximum-depth-of-binary-tree.md) — 🔁 **Must review: recursion**
+  - [LC 530. Minimum Absolute Difference in BST](tree-dfs/0530-minimum-absolute-difference-in-bst.md) — 🔁 **Must review: inorder traversal**
 - Tree - BFS: [LC 637. Average of Levels in Binary Tree](tree-bfs/0637-average-of-levels-in-binary-tree.md) — 🔁 **Must review: level-order traversal**
 
 ## Patterns will be covered
